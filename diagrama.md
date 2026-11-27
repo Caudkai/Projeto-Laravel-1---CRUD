@@ -1,3 +1,7 @@
+# Diagrama de Funcionalidades - Baozi Store
+
+```mermaid
+flowchart LR
 
 usecaseDiagram
 actor "Usuário da API" as Usuario
@@ -45,3 +49,5 @@ Usuario --> UO2
 Usuario --> UO3
 Usuario --> UO4
 Usuario --> UO5
+
+```
